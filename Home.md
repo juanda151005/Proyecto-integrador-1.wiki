@@ -29,7 +29,4 @@ Welcome to the Proyecto-integrador-1 wiki!
  
 ## 2. Retrospective
  
-   1. [Retrospective 1](#)
-   2. [Retrospective 2](#)
-   3. [Retrospective 3](#)
-   4. [Retrospective 4](#)
+   1. [Product vision](#)
