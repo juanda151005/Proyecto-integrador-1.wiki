@@ -30,3 +30,5 @@ Welcome to the Proyecto-integrador-1 wiki!
 ## 2. Retrospective
  
    1. [Product vision](ProductVision.md)
+
+## 3. Activities
