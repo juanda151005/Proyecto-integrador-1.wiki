@@ -1,13 +1,13 @@
 # Bayron David Mena
 
 ## What work did you complete last week?
--
+- I assisted in the development of the domain model and functional requirements.
+ 
+## Do you have any problems?
+- So far we haven't had any major problems.
 
-## Are you facing any problem or issues?
--
-
-## What have you planned for this week?
--
+## What do you have planned for this week?
+- start looking for tools and information to help us with the requirements.
 
 ---
 
