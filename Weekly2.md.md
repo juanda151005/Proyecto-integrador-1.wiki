@@ -1,0 +1,39 @@
+# Bayron David Mena
+
+## What work did you complete last week?
+-
+
+## Are you facing any problem or issues?
+-
+
+## What have you planned for this week?
+-
+
+---
+
+# Juan David Velasquez
+
+## What work did you complete last week?
+-
+
+## Are you facing any problem or issues?
+-
+
+## What have you planned for this week?
+-
+
+---
+
+# Samuel Villa Valencia
+
+## What work did you complete last week?
+- I finished the product vision, made the product vision board and added them to the wiki.
+- I also contributed to the realization of the 15 functional requirements and the domain model. 
+
+## Are you facing any problem or issues?
+- Not really, but we are still not 100% clear on where to add the domain model and the requirements.
+
+## What have you planned for this week?
+- Define which are the 12 requirements that we will perform and start looking for information to advance in these requirements.
+
+---
