@@ -11,9 +11,9 @@ Welcome to the Proyecto-integrador-1 wiki!
  
 ## 1. Weekly meetings
  
-   1. [Weekly 1: 2024-07-17](#)
-   2. [Weekly 2: 2024-07-24](Weekly#2.md)
-   3. [Weekly 3: 2024-02-12](Weekly#3.md)
+   1. [Weekly 1: 2024-07-17](Weekly1.md)
+   2. [Weekly 2: 2024-07-24](#)
+   3. [Weekly 3: 2024-02-12](#)
    4. [Weekly 4: 2024-02-22](#)
    5. [Weekly 5: 2024-02-27](#)
    6. [Weekly 6: 2024-03-05](#)
