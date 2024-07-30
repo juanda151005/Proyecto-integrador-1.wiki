@@ -1,4 +1,4 @@
-#WEEK 1
+# WEEK 1
 
 ## Juan David Velásquez Restrepo
 ### What work did you complete last week?
