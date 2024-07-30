@@ -9,8 +9,19 @@ For this work we don't have any problem, because it wasn't very complicated.
 
 
 ## Bayron David Mena Rodriguez
+### What work did you complete last week?
+
+### Are you facing any problem or issues?
+
+### What have you planned for this week?
 
 
 ## Samuel Villa Valencia
+### What work did you complete last week?
+
+### Are you facing any problem or issues?
+
+### What have you planned for this week?
+
 
 
