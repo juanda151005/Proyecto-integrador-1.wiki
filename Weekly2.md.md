@@ -14,13 +14,13 @@
 # Juan David Velasquez
 
 ## What work did you complete last week?
--
+- Last week I contributed different ideas for the functional requirements of our project
 
 ## Are you facing any problem or issues?
 - For this work we don't have any problem, because it wasn't very complicated.
 
 ## What have you planned for this week?
--
+- search for information that will help us to correctly develop functional requirements
 
 ---
 
