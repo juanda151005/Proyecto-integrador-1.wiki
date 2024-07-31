@@ -1,3 +1,5 @@
+#WEEK 2
+
 # Bayron David Mena
 
 ## What work did you complete last week?
@@ -18,8 +20,6 @@
 
 ## Are you facing any problem or issues?
 - For this work we don't have any problem, because it wasn't very complicated.
-
-#WEEK 2
 
 ## What have you planned for this week?
 - Search for information that will help us to correctly develop functional requirements
