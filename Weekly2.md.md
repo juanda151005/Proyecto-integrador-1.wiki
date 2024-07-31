@@ -20,7 +20,7 @@
 - For this work we don't have any problem, because it wasn't very complicated.
 
 ## What have you planned for this week?
-- search for information that will help us to correctly develop functional requirements
+- Search for information that will help us to correctly develop functional requirements
 
 ---
 
