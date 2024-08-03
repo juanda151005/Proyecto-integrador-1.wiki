@@ -36,4 +36,5 @@ Welcome to the Proyecto-integrador-1 wiki!
 
 ## 3. Activities
 
-   1. [Product vision](ProductVision.md)
+   1. [Team Members](Members.md)
+   2. [Product vision](ProductVision.md)
