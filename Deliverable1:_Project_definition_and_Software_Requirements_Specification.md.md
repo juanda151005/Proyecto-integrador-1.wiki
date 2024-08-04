@@ -46,6 +46,108 @@ The purpose of the TravelRate: Your Global Travel Guide software is to offer a c
 ## 1.4 Definitions
 
 # 2. References
+## Sample input/output formats
+
+### Input
+---
+#### User registration form:
+Input: Name, email, password, travel interests (optional).<br>
+Validations: Password with a minimum of 8 characters, including at least one uppercase letter, one lowercase letter, one number and one special character.
+
+```json
+{
+  "name": "John Doe",
+  "email": "johndoe@example.com",
+  "password": "P@ssw0rd",
+  "interests": ["historical", "beach", "adventure"]
+}
+```
+
+#### Posting city reviews:
+Input: user ID, city ID, rating, comments.
+```json
+{
+  "userId": "12345",
+  "cityId": "67890",
+  "rating": "4.5",
+  "comments": "Great city with a rich history and vibrant nightlife."
+}
+```
+
+### Output
+---
+#### User profile:
+Output: profile information, travel history, saved routes.
+```json
+{
+  "name": "John Doe",
+  "email": "johndoe@example.com",
+  "travelHistory": [
+    {
+      "cityId": "67890",
+      "cityName": "Rome",
+      "visitedDate": "2023-06-15"
+    }
+  ],
+  "savedRoutes": [
+    {
+      "routeId": "001",
+      "routeName": "Italian Heritage",
+      "cities": [ "Rome", "Florence", "Venice" ]
+    }
+  ]
+}
+```
+#### City search results:
+Output: List of cities with summary information, including average rating and number of reviews.
+```json
+{
+  "cities": [
+    {
+      "cityId": "123",
+      "cityName": "Paris",
+      "averageRating": 4.7,
+      "reviewsCount": 2000
+    },
+    {
+      "cityId": "456",
+      "cityName": "New York",
+      }, { "averageRating": 4.5,
+      "reviewsCount": 1500
+    }
+  ]
+}
+```
+## Background information
+Different tools are planned to be used for the development of the project.
+- More than 80% of travelers prefer to plan their vacations entirely online, according to the latest Hilton Global Trends Survey.
+- The vast majority of travelers (around 90%) search online to choose destinations, accommodations, activities and transportation.
+- Images, videos and online reviews have a major impact on travelers' decisions.
+- Online booking pages have grown by about 28.3 percent in the first quarter of 2024.
+---
+
+[1] Page with statistics about tourism trends and types https://www.barcelo.com/pinandtravel/en <br>
+[2] Use of AI for personalized recommendations Justified by the need to offer more relevant travel experiences tailored to individual user preferences
+- Google maps API [Link](https://developers.google.com/maps/apis-by-platform?hl=es-419)
+- OpenAI API [Link](https://platform.openai.com/docs/overview)
+
+## Description of the problem to be solved.
+
+- Lack of authenticity in travel reviews: Many platforms have biased or sponsored reviews. TravelRate seeks to provide authentic reviews from a diverse community of travelers.
+
+- Difficulty in planning customized trips: Travelers often find it challenging to organize routes and activities that align with their interests. 
+
+- TravelRate will make it easier to create and customize travel routes.
+
+- Disinformation about destinations and activities: Users need accurate and up-to-date information about cities and attractions. TravelRate will provide complete and up-to-date data for better decision making.
+
+## Special packaging instructions
+
+- The software must be packaged as a secure web application, with HTTPS protection.
+
+- Compliance with laws: Consider data privacy regulations (such as GDPR).
+
+- Export user data, reviews and travel routes in standard formats (e.g. JSON, CSV).
 
 # 3. Specific requirements
 ## 3.1 External interfaces
