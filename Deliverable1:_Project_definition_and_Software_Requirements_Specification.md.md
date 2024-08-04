@@ -30,7 +30,7 @@ Table of Contents
 
 # 1. Introduction
 ## 1.1 Purpose
-
+The purpose of the TravelRate: Your Global Travel Guide software is to offer a comprehensive platform for travelers looking for diverse opinions on cities and tourist attractions. This website will allow users to explore their preferred travel destinations, access a list of the 250 most rated cities by travelers around the world, and create and save their own personalized travel routes. TravelRate also aims to collect and present opinions from a wide variety of travelers, facilitating a more efficient and comprehensive search for the ideal destination, saving time and effort in the travel planning process.
 ## 1.2 Scope
 
 ## 1.3 Product Overview
