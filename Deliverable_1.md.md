@@ -42,6 +42,9 @@ The purpose of the TravelRate: Your Global Travel Guide software is to offer a c
 ### 1.3.3 User characteristics
 The target group of the website are people who are passionate about travel and discovering new places. These users want to explore unique and authentic tourist destinations, and are looking for enriching experiences that expand their cultural knowledge. In addition, they want to be well informed about the destinations they visit, including historical, cultural, and practical facts about the sights. This group also appreciates personalized recommendations based on their specific interests, whether it's food, adventure, art, or history. They are looking for a reliable tool that offers them accurate and up-to-date information, to plan their trips efficiently and enjoy each experience to the fullest. In short, our users are curious and demanding travelers, who seek to maximize their enjoyment and knowledge in each destination they visit.
 ### 1.3.4 Limitations
+Some of the possible limitations that could be had during the development of the website would be:
+
+- Quality and Reliability of Reviews: Ensuring that reviews and ratings are genuine and of quality can be a challenge. Fake or malicious reviews could affect the credibility of the platform.
 
 ## 1.4 Definitions
 
