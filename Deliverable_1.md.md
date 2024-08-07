@@ -46,11 +46,11 @@ Some of the possible limitations that could be had during the development of the
 
 - Quality and Reliability of Reviews: Ensuring that reviews and ratings are genuine and of quality can be a challenge. Fake or malicious reviews could affect the credibility of the platform.
 
--Diversity of Opinions: Collecting opinions from a wide variety of travelers can be difficult, especially in less popular destinations. This could limit the wealth of information available to some places.
+- Diversity of Opinions: Collecting opinions from a wide variety of travelers can be difficult, especially in less popular destinations. This could limit the wealth of information available to some places.
 
 - Data Update: Keeping up-to-date information about destinations and tourist attractions can be complicated and time-consuming and resource-intensive, especially if it's an extensive list of cities and places.
 
--Internet Connection Dependency: The full functionality of the platform may depend on an internet connection, which could be a limitation for travelers in areas with limited connectivity.
+- Internet Connection Dependency: The full functionality of the platform may depend on an internet connection, which could be a limitation for travelers in areas with limited connectivity.
 
 ## 1.4 Definitions
 
