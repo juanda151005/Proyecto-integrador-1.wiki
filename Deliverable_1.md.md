@@ -36,6 +36,7 @@ The purpose of the TravelRate: Your Global Travel Guide software is to offer a c
 ## 1.3 Product Overview
 
 ### 1.3.1 Product perspective
+TravelRate will be designed to provide diverse and detailed opinions about cities and tourist attractions to travelers around the world. Through a combination of AI and user-generated content, TravelRate seeks to change the way people plan their trips, offering personalized tools and valuable resources to maximize the travel experience. For its development, programming languages such as HTML and CSS will be used for the frontend part and Django for the management of the backend. We also have planned to include OpenAI's chatGPT to give recommendations to the users and help them plan their trip.
 
 ### 1.3.2 Product functions
 The website will:
@@ -48,7 +49,7 @@ The website will:
 
 - Allow to create custom travel routes.
 
-- Give recommendations through the use of AI.
+- Give recommendations and help in planning through the use of AI.
 
 ### 1.3.3 User characteristics
 The target group of the website are people who are passionate about travel and discovering new places. These users want to explore unique and authentic tourist destinations, and are looking for enriching experiences that expand their cultural knowledge. In addition, they want to be well informed about the destinations they visit, including historical, cultural, and practical facts about the sights. This group also appreciates personalized recommendations based on their specific interests, whether it's food, adventure, art, or history. They are looking for a reliable tool that offers them accurate and up-to-date information, to plan their trips efficiently and enjoy each experience to the fullest. In short, our users are curious and demanding travelers, who seek to maximize their enjoyment and knowledge in each destination they visit.
