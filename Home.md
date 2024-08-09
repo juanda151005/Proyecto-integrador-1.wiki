@@ -38,4 +38,5 @@ Welcome to the Proyecto-integrador-1 wiki!
 
    1. [Team Members](Members.md)
    2. [Product vision](ProductVision.md)
-   3. [Requirements list](Requirements.md)
+   3. [Domain model](Domain.md)
+   4. [Requirements list](Requirements.md)
