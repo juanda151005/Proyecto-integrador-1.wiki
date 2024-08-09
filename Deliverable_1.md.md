@@ -32,6 +32,38 @@ Table of Contents
 ## 1.1 Purpose
 The purpose of the TravelRate: Your Global Travel Guide software is to offer a comprehensive platform for travelers looking for diverse opinions on cities and tourist attractions. This website will allow users to explore their preferred travel destinations, access a list of the 250 most rated cities by travelers around the world, and create and save their own personalized travel routes. TravelRate also aims to collect and present opinions from a wide variety of travelers, facilitating a more efficient and comprehensive search for the ideal destination, saving time and effort in the travel planning process.
 ## 1.2 Scope
+**a) Product Name:**
+
+**TravelRate:** A Python and Django-based web platform that facilitates the exchange of talent between workers and companies.
+
+**b) Product Features:**
+
+The TravelRate platform will allow users (travel and sightseeing enthusiasts) to share their experiences of the places they have visited. Key features include:
+
+- **City Ratings:** Users can rate cities they have visited based on parameters such as security, gastronomy, etc.
+- **Respond to Reviews:** Users can respond to the reviews of other users to help and/or complement the reviews.
+- **Create Travel Routes:** Users can create new travel routes they have done or want to do, rate them, and post them.
+- **Save Travel Routes:** Users can save their own travel routes or those of other users that they have made or want to make.
+
+**c) Software Application:**
+
+The TravelRate platform will be applied in tourist and traveler environments, connecting the best tourist places for every taste. It connects people from different sectors and geographic regions who like to visit new places and explore the world.
+
+**Benefits:**
+
+- **Personalized Travel Recommendations:** TravelRate connects users to tourist spots tailored to their preferences, ensuring that each user finds destinations that match their interests, whether it's adventure, relaxation, culture, or cuisine.
+- **Networking Opportunities:** The platform connects people from diverse sectors and regions, fostering a community of like-minded travelers who can share experiences, tips, and recommendations.
+
+**Objectives and Goals:**
+
+- **Foster a Global Travel Community:** Connect travelers from different regions and sectors to promote cultural exchange and shared experiences. Build an active community of users who engage in discussions, share tips, and collaborate on travel plans.
+- **Enhance User Experience:** Provide personalized recommendations to users based on their preferences and travel history.
+- **Achieve a user satisfaction rate of 90%** by regularly gathering feedback and implementing improvements.
+- **Ensure that 80% of featured destinations** have user-generated content, such as reviews and photos.
+
+**Consistency with Higher Level Specifications:**
+
+To ensure that TravelRate meets overall business objectives, such as increasing user participation, improving user satisfaction, and providing accurate information on tourist sites.
 
 ## 1.3 Product Overview
 
@@ -65,6 +97,24 @@ Some of the possible limitations that could be had during the development of the
 - Internet Connection Dependency: The full functionality of the platform may depend on an internet connection, which could be a limitation for travelers in areas with limited connectivity.
 
 ## 1.4 Definitions
+- **AI:** Artificial Intelligence. The simulation of human intelligence processes by machines, especially computer systems.
+- **API:** Application Programming Interface. A set of protocols and tools for building and interacting with software applications.
+- **CSS:** Cascading Style Sheets. A style sheet language used for describing the presentation of a document written in HTML or XML.
+- **Django:** A high-level Python web framework that encourages rapid development and clean, pragmatic design.
+- **FR:** Functional Requirement. A specific behavior or function that the system must be able to perform.
+- **GDPR:** General Data Protection Regulation. A regulation in EU law on data protection and privacy in the European Union and the European Economic Area.
+- **HTML:** Hypertext Markup Language. The standard markup language for creating web pages and web applications.
+- **HTTPS:** Hypertext Transfer Protocol Secure. An extension of HTTP that is used for secure communication over a computer network within a web browser.
+- **SRS:** Software Requirements Specification. A document that describes the intended purpose, functionalities, and environment of software to be developed.
+- **Authentication System:** A security process that ensures that users are who they claim to be, typically involving the use of usernames and passwords.
+- **Backend:** The server-side part of a web application, responsible for managing the database, application logic, and server configuration.
+- **Frontend:** The client-side part of a web application, responsible for the user interface and user experience.
+- **OpenAI's ChatGPT:** An advanced AI language model developed by OpenAI, used for generating human-like text based on input prompts.
+- **Ranking System:** A system that orders items (such as cities) based on criteria such as user ratings or other measurable factors.
+- **Route Planning:** The process of designing and organizing an itinerary or sequence of destinations to be visited.
+- **Search Filters:** Tools that allow users to narrow down search results based on specific criteria such as location, rating, or size.
+- **Travel History:** A record of places a user has visited, stored within their profile for reference or sharing.
+- **User-Generated Content:** Content created and shared by users of a platform, such as reviews, ratings, or comments.
 
 # 2. References
 ## Sample input/output formats
@@ -200,11 +250,23 @@ Different tools are planned to be used for the development of the project.
 
 
 ## 3.3 Usability requirements
-
+- **WHEN** navigating the platform, it **SHOULD BE** intuitive and simple, with a logical structure consistent with current platform models.
+- **DURING USE** of the website, the design **SHALL MINIMIZE** the occurrence of errors by users through the clarity of city and route search instructions.
+- **WHILE** browsing the website, the response time of the system to the user's actions **MUST BE** fast and satisfactory, avoiding long waiting times for loading.
+- **WHEN** performing a search for city or route information, the system **SHOULD PROVIDE** accurate and relevant results based on the user's input.
+- **AFTER** using the platform for navigation and search, users **SHOULD FEEL** satisfied with their experience.
 ## 3.4 Performance requirements
-
+- The TravelRator system **SHALL RESPOND** to user login requests **WITHIN 3 seconds**.
+- The profile pages in TravelRator will have a loading time of **2 seconds on average** across different devices and browsers.
+- The Travel Rate system **MUST SUPPORT** a minimum of **300 online users**.
+- The TravelRator system **SHALL HANDLE** a minimum of **1,000 search queries PER MINUTE** without performance degradation.
+- The TravelRator system **SHALL PROCESS** user data updates (e.g., profile edits) **WITHIN 2 seconds** of submission.
 ## 3.5 Logical database requirements
-
+- The TravelRator system **SHALL RESPOND** to user login requests **WITHIN 3 seconds**.
+- The profile pages in TravelRator will have a loading time of **2 seconds on average** across different devices and browsers.
+- The Travel Rate system **MUST SUPPORT** a minimum of **300 online users**.
+- The TravelRator system **SHALL HANDLE** a minimum of **1,000 search queries PER MINUTE** without performance degradation.
+- The TravelRator system **SHALL PROCESS** user data updates (e.g., profile edits) **WITHIN 2 seconds** of submission.
 ## 3.6 Design constraints
 
 # 4. Video
