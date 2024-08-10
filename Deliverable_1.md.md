@@ -222,11 +222,20 @@ Different tools are planned to be used for the development of the project.
 
 # 3. Specific requirements
 ## 3.1 External interfaces
-### User Interface
+| Name of item        | City information                                                         | City rankings                                                     | Route creation                                                   | City recommendation                                                |
+|---------------------|--------------------------------------------------------------------------|-------------------------------------------------------------------|------------------------------------------------------------------|-------------------------------------------------------------------|
+| **Description of purpose** | Collect and update relevant city data to keep the database current and accurate | Provide users with detailed and ranking information about cities   | Provide users with tools for route creation                      | Collect and analyze user data to understand their travel preferences using AI to provide personalized recommendations |
+| **Source of input or destination of output** | External APIs and databases providing city data                      | User interface where rankings are displayed                        | Users enter cities to travel routes and user interface where travel routes are displayed | User-entered information, search history                           |
+| **Valid range, accuracy, and/or tolerance** | Data must be accurate and up-to-date                                 | The information provided should reflect up-to-date data with accuracy | n/a                                                              | Entries should be congruent with user interests                    |
+| **Units of measure**   | Demographic, weather and other data                                      | City rankings with scores from 1 to 10                              | n/a                                                              | User preferences and tastes                                        |
+| **Timing**            | City information must be constantly updated                              | The outputs should be generated immediately upon user request, with response times within seconds | Entry of cities to the route should be immediate               | Recommendations should be generated quickly after a recommendation is requested |
+| **Relationships to other inputs/outputs** | Link to user’s ratings and personalized recommendations              | The information displayed to the user depends on the related input data | Information displayed to the user should be consistent with the information in rankings | Recommendations generated are related to the input data and patterns detected by the AI |
+| **Screen formats/organization** | Travel routes with the different cities                               | Screen is showing rankings in an organized and easy to understand way | Screen displays routes in an organized way                      | Organized screens displaying city recommendations in a visually appealing format |
+| **Window formats/organization** | n/a                                                                        | n/a                                                               | Organized windows that allow the user to view route information  | User preferences and data in structured formats, e.g., JSON, relational databases |
+| **Data formats**       | Structured data in JSON or XML to be imported into the database         | Output in HTML or JSON format for display on the web                | Output in HTML or JSON format for viewing on the web             | n/a                                                               |
+| **Command formats**    | Commands to search, filter, and modify data within the site             | The site responses to requested commands like filters               | Commands for searching, filtering, and modifying data within travel routes | Commands to adjust preferences, request new recommendations, and update user data |
+| **End messages**       | n/a                                                                      | Confirmation messages to the user when an action has been completed, e.g., “City scored successfully” | Confirmation messages to the user when an action has been completed, e.g., “Route saved successfully” | Messages to the user indicating that recommendations have been successfully generated, e.g., “Here are your personalized travel recommendations” |
 
-### Data Interface
-
-### Communication Interface
 
 ## 3.2 Functions
 | UID  | Requirement Description                                                                                                                                            |
