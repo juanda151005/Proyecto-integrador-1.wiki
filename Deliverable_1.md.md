@@ -281,3 +281,7 @@ Different tools are planned to be used for the development of the project.
 # 4. Video
 
 # 5. Project management
+- Weekly meetings
+   1. [Weekly 1: 2024-07-24](Weekly1.md)
+   2. [Weekly 2: 2024-07-24](Weekly2.md)
+- See backlog [here](https://github.com/users/juanda151005/projects/3)
