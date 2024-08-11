@@ -279,6 +279,7 @@ Different tools are planned to be used for the development of the project.
 ## 3.6 Design constraints
 
 # 4. Video
+- [Click Here](https://www.youtube.com/watch?v=TwGQvWhHWNY)
 
 # 5. Project management
 - Weekly meetings
