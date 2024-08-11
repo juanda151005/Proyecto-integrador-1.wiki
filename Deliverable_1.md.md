@@ -276,7 +276,80 @@ Different tools are planned to be used for the development of the project.
 - The Travel Rate system **MUST SUPPORT** a minimum of **300 online users**.
 - The TravelRator system **SHALL HANDLE** a minimum of **1,000 search queries PER MINUTE** without performance degradation.
 - The TravelRator system **SHALL PROCESS** user data updates (e.g., profile edits) **WITHIN 2 seconds** of submission.
-## 3.6 Design constraints
+## 3.6 Design Constraints
+
+### Regulatory Compliance
+
+#### Data Privacy and Security
+- The system must comply with the General Data Protection Regulation (GDPR) and other relevant data protection laws.
+- This imposes constraints on how user data is collected, stored, processed, and shared.
+- All user data must be encrypted during storage and transmission, and users must have the ability to manage their data (e.g., request deletion or access).
+
+### Technology Stack
+
+#### Legacy Integration
+- The system must integrate with existing legacy systems, including databases and third-party APIs that are already in use within the organization.
+- This may limit the choice of new technologies or frameworks that can be adopted.
+
+#### Frontend and Backend
+- The frontend must be developed using HTML and CSS, and the backend must utilize Django.
+- This constrains the selection of tools and frameworks that can be used in the project, as well as the programming languages.
+
+### Performance Constraints
+
+#### System Load
+- The system must support a minimum of 300 concurrent users and handle a minimum of 1,000 search queries per minute without performance degradation.
+- This imposes constraints on the system architecture, requiring careful design of load balancing, database queries, and caching mechanisms.
+
+#### Response Time
+- The system must ensure that user login requests are processed within 3 seconds, and profile pages load within 2 seconds.
+- This necessitates optimization at both the server and client sides, as well as efficient database management.
+
+### User Experience
+
+#### Cross-Browser Compatibility
+- The system must be compatible with major web browsers (e.g., Chrome, Firefox, Safari, Edge) on both desktop and mobile platforms.
+- This restricts the use of certain cutting-edge features that may not be uniformly supported across all browsers.
+
+#### Accessibility
+- The system must meet accessibility standards such as WCAG 2.1, ensuring that it is usable by people with disabilities.
+- This requires the inclusion of features like screen reader support, keyboard navigation, and appropriate color contrasts, which may limit design choices.
+
+### Security Constraints
+
+#### Secure Communication
+- All data exchanged between the client and server must be secured using HTTPS.
+- This imposes a constraint on the system design, requiring the use of SSL/TLS certificates and secure coding practices to prevent vulnerabilities like cross-site scripting (XSS) and SQL injection.
+
+#### Authentication and Authorization
+- The system must include a robust authentication and authorization mechanism to protect user accounts and data.
+- This necessitates the use of secure password storage techniques (e.g., hashing), multi-factor authentication, and role-based access control (RBAC).
+
+### Data Management
+
+#### Data Storage
+- User data, including profiles, travel history, and saved routes, must be stored in an online repository that is both secure and scalable.
+- The choice of database technology must support high availability and redundancy, which may limit the options for database management systems.
+
+#### Data Export
+- The system must allow users to export their data (e.g., reviews, travel routes) in standard formats such as JSON or CSV.
+- This imposes constraints on how data is structured and stored within the system.
+
+### Internationalization and Localization
+
+#### Multilingual Support
+- The system must support multiple languages to cater to a global audience.
+- This constraint affects the design of the user interface, content management, and possibly the database schema to accommodate text in various languages.
+
+### Project Limitations
+
+#### Budget and Resources
+- The project has a limited budget and resource allocation, which constrains the scope of features that can be implemented.
+- This requires prioritization of essential features and possibly the use of open-source tools to minimize costs.
+
+#### Development Timeline
+- The system must be developed within a specific timeline, which limits the time available for research, development, testing, and deployment.
+- This may lead to the need for compromises in the selection of tools, technologies, or feature sets.
 
 # 4. Video
 - [Click Here](https://www.youtube.com/watch?v=TwGQvWhHWNY)
