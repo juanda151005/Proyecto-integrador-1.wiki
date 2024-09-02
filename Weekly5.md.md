@@ -1,0 +1,34 @@
+# WEEK 6
+
+# Bayron David Mena
+
+## What work did you complete last week?
+ 
+## Do you have any problems?
+
+## What do you have planned for this week?
+
+---
+
+# Juan David Velasquez
+
+## What work did you complete last week?
+
+## Are you facing any problem or issues?
+
+## What have you planned for this week?
+
+---
+
+# Samuel Villa Valencia
+
+## What work did you finish last week?
+- I finished the code and the first deliverable, I am also finishing the presentation and the last details for this week's presentation.
+
+## Do you have any problems or issues?
+- Actually, no problems to solve this week.
+
+## What do you have planned for this week?
+- Present the sprint 1 of the project and apply the possible recommendations of the teacher.
+
+---
