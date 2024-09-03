@@ -17,7 +17,7 @@
 ## Are you facing any problem or issues?
 - I didn't have any problem last week.
 ## What have you planned for this week?
-- For this week I hope to advance in the development of the website, adding the function that when you click on a city the reviews of it are shown.
+- 
 ---
 
 # Samuel Villa Valencia
