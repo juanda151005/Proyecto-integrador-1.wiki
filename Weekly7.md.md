@@ -13,9 +13,9 @@
 # Juan David Velasquez
 
 ## What work did you complete last week?
-- Last week I added a lot of reviews about each city to the database and I made the navbar.
+- I developed the functionality to show reviews of a city when it is clicked.
 ## Are you facing any problem or issues?
-- I had a small problem generating the reviews
+- Last week i didn't have problem.
 ## What have you planned for this week?
 - for this week I hope to do the log in.
 ---
