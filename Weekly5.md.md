@@ -13,9 +13,9 @@
 # Juan David Velasquez
 
 ## What work did you complete last week?
-
+- Last week I added the reviews model to the database.
 ## Are you facing any problem or issues?
-
+- I had an error with database migrations.
 ## What have you planned for this week?
 - This week I hope to add some reviews about all cities to the database.
 ---
