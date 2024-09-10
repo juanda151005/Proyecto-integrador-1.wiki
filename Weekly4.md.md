@@ -13,11 +13,11 @@
 # Juan David Velasquez
 
 ## What work did you complete last week?
-
+- Last week I started to work in the Deliverable 1.
 ## Are you facing any problem or issues?
-
+- I didn't have problem last week.
 ## What have you planned for this week?
-
+- This week I hope to add the reviews model.
 ---
 
 # Samuel Villa Valencia
