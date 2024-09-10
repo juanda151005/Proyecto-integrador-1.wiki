@@ -17,7 +17,7 @@
 ## Are you facing any problem or issues?
 - I didn't have problem last week.
 ## What have you planned for this week?
-- This week I hope to add the reviews model.
+- This week I hope to add the reviews model to the database.
 ---
 
 # Samuel Villa Valencia
