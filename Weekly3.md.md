@@ -3,11 +3,11 @@
 # Bayron David Mena
 
 ## What work did you complete last week?
- 
+- Last week I added the images of the cities to the database.
 ## Do you have any problems?
-
+- I didn't have problem last week.
 ## What do you have planned for this week?
-
+- I hope to be able to add the city reviews to the database and start to work in Deriverable 1.
 ---
 
 # Juan David Velasquez
