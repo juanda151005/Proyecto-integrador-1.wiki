@@ -17,7 +17,7 @@
 ## Are you facing any problem or issues?
 
 ## What have you planned for this week?
-
+- This week I hope to add some reviews about all cities to the database.
 ---
 
 # Samuel Villa Valencia
