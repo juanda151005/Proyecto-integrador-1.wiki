@@ -13,7 +13,7 @@
 # Juan David Velasquez
 
 ## What work did you complete last week?
-- I developed the functionality to show reviews of a city when it is clicked.
+- I developed the functionality to show reviews of a city when it is clicked and I made the navbar.
 ## Are you facing any problem or issues?
 - Last week I didn't have problem.
 ## What have you planned for this week?
