@@ -13,11 +13,11 @@
 # Juan David Velasquez
 
 ## What work did you complete last week?
-- Last week I added a lot of reviews about each city to the database.
+- Last week I searched for information on many cities around the world to feed the database.
 ## Are you facing any problem or issues?
 - I didn't have any problem last week.
 ## What have you planned for this week?
-- 
+- By this week I hope to start with the development of the page where the cities that are in the database will be.
 ---
 
 # Samuel Villa Valencia
