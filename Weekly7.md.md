@@ -13,7 +13,7 @@
 # Juan David Velasquez
 
 ## What work did you complete last week?
-
+- Last week I added a lot of reviews about each city to the database.
 ## Are you facing any problem or issues?
 
 ## What have you planned for this week?
