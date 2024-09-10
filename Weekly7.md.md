@@ -3,11 +3,11 @@
 # Bayron David Mena
 
 ## What work did you complete last week?
- 
+- I started to develop the diagrams for the project.
 ## Do you have any problems?
-
+- I didn't have problem.
 ## What do you have planned for this week?
-
+- I hope to finish the diagrams
 ---
 
 # Juan David Velasquez
