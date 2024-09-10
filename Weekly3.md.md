@@ -13,11 +13,11 @@
 # Juan David Velasquez
 
 ## What work did you complete last week?
-
+- Last week I developed the page where all the cities in the database are shown.
 ## Are you facing any problem or issues?
-
+- I didn't have problem last week.
 ## What have you planned for this week?
-
+- This week I will start to work in the Deriverable 1.
 ---
 
 # Samuel Villa Valencia
