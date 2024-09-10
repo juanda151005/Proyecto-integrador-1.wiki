@@ -15,9 +15,9 @@
 ## What work did you complete last week?
 - I developed the functionality to show reviews of a city when it is clicked.
 ## Are you facing any problem or issues?
-- Last week i didn't have problem.
+- Last week I didn't have problem.
 ## What have you planned for this week?
-- for this week I hope to do the log in.
+- For this week I hope to do the log in.
 ---
 
 # Samuel Villa Valencia
