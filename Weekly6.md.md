@@ -17,7 +17,7 @@
 ## Are you facing any problem or issues?
 - I had a small problem generating the reviews
 ## What have you planned for this week?
-- for this week I hope to do the log in.
+- This week I hope to develop the functionality that when you click on a city, the reviews of that city are shown.
 
 ---
 
