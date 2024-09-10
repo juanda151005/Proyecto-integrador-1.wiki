@@ -3,11 +3,11 @@
 # Bayron David Mena
 
 ## What work did you complete last week?
- 
+- Help add the reviews to the database
 ## Do you have any problems?
-
+- I had an error with database migrations.
 ## What do you have planned for this week?
-
+- This week I hope to add the images of the missing cities.
 ---
 
 # Juan David Velasquez
