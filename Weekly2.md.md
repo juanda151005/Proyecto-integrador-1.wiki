@@ -1,13 +1,12 @@
 # WEEK 3
 
 # Bayron David Mena
-
 ## What work did you complete last week?
- 
+- last week I started to search about the cities, pictures and what reviews they had to create the city ratings.
 ## Do you have any problems?
-
+- I did not have any problems.
 ## What do you have planned for this week?
-
+- I hope to add some reviews to the database.
 ---
 
 # Juan David Velasquez
