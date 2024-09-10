@@ -3,11 +3,11 @@
 # Bayron David Mena
 
 ## What work did you complete last week?
- 
+ - Last week, I finished the setup of the 'User' application and integrated it into the main project by adding it to INSTALLED_APPS.
 ## Do you have any problems?
-
+- I didn't have any problem
 ## What do you have planned for this week?
-
+- finish the first deliverable.
 ---
 
 # Juan David Velasquez
