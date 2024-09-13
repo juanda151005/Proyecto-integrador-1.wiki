@@ -3,9 +3,9 @@
 # Bayron David Mena
 
 ## What work did you complete last week?
-- 
+- Last week I completed the mockup and started making deployment diagrams for deliverable 2.
 ## Do you have any problems?
-- 
+- I did not have any problem
 ## What do you have planned for this week?
 - 
 ---
