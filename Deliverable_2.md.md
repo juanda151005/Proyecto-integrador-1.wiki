@@ -42,3 +42,5 @@ Table of Contents
    6. Weekly 8: 2024-07-24](Weekly2.md)
 - See sprint retrospective [here](Retrospective1.md)
 - See backlog [here](https://github.com/users/juanda151005/projects/3/views/4)
+- See presentation [here](https://www.canva.com/design/DAGQdluOkjs/19YMsLbjUm1szk-AOzo_5w/edit?utm_content=DAGQdluOkjs&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+
