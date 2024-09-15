@@ -2,6 +2,8 @@ Table of Contents
 =
 - [1. Architecture & Data](#1-architecture)
    - [1.1 Deployment Diagram](#11-deployment)
+![Diagrama sin título](https://github.com/user-attachments/assets/51136dc6-084b-473b-9ba1-22a85ad93e84)
+
    - [1.2 Component Diagram](#12-component)
    - [1.3 Data Model](#13-data)
 
