@@ -27,5 +27,5 @@ Table of Contents
    4. Weekly 6: 2024-07-24](Weekly2.md)
    5. Weekly 7: 2024-07-24](Weekly2.md)
    6. Weekly 8: 2024-07-24](Weekly2.md)
-- See sprint retrospective [here](Retrospective.md)
+- See sprint retrospective [here](Retrospective1.md)
 - See backlog [here](https://github.com/users/juanda151005/projects/3/views/4)
