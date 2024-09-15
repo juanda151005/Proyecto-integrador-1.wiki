@@ -3,13 +3,14 @@ Table of Contents
 - [1. Architecture & Data](#1-architecture)
    - [1.1 Deployment Diagram](#11-deployment)
 ![Diagrama sin título](https://github.com/user-attachments/assets/51136dc6-084b-473b-9ba1-22a85ad93e84)
+- See the model [here](https://app.diagrams.net/#G1aVcM926P5WvedM0dhtuKxjFp5jGvAZfx#%7B%22pageId%22%3A%22GkCrJs4gbzh0Ej0KVgI3%22%7D)
 
    - [1.2 Component Diagram](#12-component)
    - [1.3 Data Model](#13-data)
 
 - [2. Mockups](#2-mockups)
 ![653shots_so](https://github.com/user-attachments/assets/c82f1119-c4f3-4dd0-88a2-f474fe790ba4)
-See the Mockup [here]https://marvelapp.com/prototype/cai7i9d/screen/95521194
+- See the Mockup [here](https://marvelapp.com/prototype/cai7i9d/screen/95521194)
 - [3. Repository](#3-repository)
 
 - [4. Video](#4-video)
