@@ -5,7 +5,7 @@ Table of Contents
    - [1.2 Component Diagram](#12-component)
    - [1.3 Data Model](#13-data)
 
-- [2. Mockups](#2-mockups)
+- [2. Mockup](#2-mockup)
 
 - [3. Repository](#3-repository)
 
