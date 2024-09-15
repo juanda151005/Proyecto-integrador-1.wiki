@@ -20,7 +20,7 @@ Table of Contents
 - See the model [here](https://app.diagrams.net/#G1aVcM926P5WvedM0dhtuKxjFp5jGvAZfx#%7B%22pageId%22%3A%22GkCrJs4gbzh0Ej0KVgI3%22%7D)
 
 ## 1.2 Component Diagram
-![image](https://github.com/user-attachments/assets/420efe32-6e4d-4a47-af6b-dcbe0a9584b4)
+![image](https://github.com/user-attachments/assets/8cfb64ad-34a0-4582-b00f-572b0848ade9)
 
 ## 1.3 Data model
 ![datamodel](https://github.com/user-attachments/assets/7ca0d591-b909-40d8-9318-95a8f4814b83)
