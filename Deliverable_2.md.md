@@ -8,7 +8,8 @@ Table of Contents
    - [1.3 Data Model](#13-data)
 
 - [2. Mockups](#2-mockups)
-
+![653shots_so](https://github.com/user-attachments/assets/c82f1119-c4f3-4dd0-88a2-f474fe790ba4)
+See the Mockup [here]https://marvelapp.com/prototype/cai7i9d/screen/95521194
 - [3. Repository](#3-repository)
 
 - [4. Video](#4-video)
