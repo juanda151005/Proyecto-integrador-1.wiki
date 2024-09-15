@@ -23,12 +23,12 @@
 # Samuel Villa Valencia
 
 ## What work did you finish last week?
-- 
+- Last week I finish some details in my functional requirement, finish the data model, edit the video for the deliverable and start making the landing page of the site. 
 
 ## Do you have any problems or issues?
-- 
+- Last week i have a problem with the version control of the database but with my teammates we manage to fix that.
 
 ## What do you have planned for this week?
-- 
+- Finish the landing page, start searching for IA implementation and start making code for the 3rd sprint
 
 ---
