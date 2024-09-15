@@ -1,9 +1,9 @@
 Table of Contents
 =
 - [1. Architecture & Data](#1-architecture)
-   - [1.1 Deployment Diagram](#11-deployment)
-   - [1.2 Component Diagram](#12-component)
-   - [1.3 Data Model](#13-data)
+   - [1.1 Deployment Diagram](#11-deployment-diagram)
+   - [1.2 Component Diagram](#12-component-diagram)
+   - [1.3 Data Model](#13-data-model)
 
 - [2. Mockup](#2-mockup)
 
