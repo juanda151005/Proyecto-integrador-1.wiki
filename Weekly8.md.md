@@ -7,7 +7,7 @@
 ## Do you have any problems?
 - I did not have any problem
 ## What do you have planned for this week?
-- 
+- Start searching for IA implementation
 ---
 
 # Juan David Velasquez
