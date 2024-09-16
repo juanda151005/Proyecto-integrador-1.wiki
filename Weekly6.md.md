@@ -3,9 +3,9 @@
 # Bayron David Mena
 
 ## What work did you complete last week?
- 
+- Last week I added a lot of images of the cities.
 ## Do you have any problems?
-
+- I didn't have any problems
 ## What do you have planned for this week?
 
 ---
