@@ -7,7 +7,7 @@
 ## Do you have any problems?
 - I didn't have any problems
 ## What do you have planned for this week?
-
+- I will start drawing up the project diagrams.
 ---
 
 # Juan David Velasquez
