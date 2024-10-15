@@ -47,7 +47,7 @@ The nav-bar is present always in the site
 - See the code [here](https://github.com/juanda151005/Proyecto-integrador-1)
 
 # 4. Video
-- [Click Here](#) PENDIENTE
+- [Click Here](https://www.youtube.com/watch?v=5W81LsWFzHE)
 
 # 5. Project management
 - Weekly meetings
