@@ -29,7 +29,16 @@ Table of Contents
 - See the model [here](https://app.genmymodel.com/api/projects/_tvoZ0G93Ee-m5L2WiEAA5A/diagrams/_tvoZ0m93Ee-m5L2WiEAA5A/svg)
 
 # 2. Corporative Image
-- PENDIENTE
+## Discover the wonders the world has in store for you
+IMAGEN
+
+Homepage with the logo inthe nav bar and the lemma
+![image](https://github.com/user-attachments/assets/23948d1a-f6df-405b-9f83-f23ef12d81b5)
+-
+
+The nav-bar is present always in the site
+![image](https://github.com/user-attachments/assets/1c1010ce-a84f-4c54-acba-7f57836f280e)
+-
 
 # 3. Repository
 - See the code [here](https://github.com/juanda151005/Proyecto-integrador-1)
