@@ -25,12 +25,13 @@
 # Samuel Villa Valencia
 
 ## What work did you finish last week?
-- 
+- I finish the menu where your personal routes are, I also add the modify and delete buttons in that section but they are not functional yet.
+- I start the public routes page.
 
 ## Do you have any problems or issues?
-- 
+- I have a problem doing the public route page because I put the edit and delete buttons in all routes so I had to change the code and use some libraries to make the edit and delete options only for your personal routes.
 
 ## What do you have planned for this week?
-- 
+- I am finishing my two functional requirements and I plan to add some style to look it better.
 
 ---
