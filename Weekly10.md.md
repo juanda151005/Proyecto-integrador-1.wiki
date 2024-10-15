@@ -26,12 +26,13 @@
 # Samuel Villa Valencia
 
 ## What work did you finish last week?
-- 
+- I look up for the implementation of IA and help my teammates in the development.
+- I also start doing my functional requirements such as save the routes and modify/delete them.
 
 ## Do you have any problems or issues?
-- 
+- I have a small problem with the API, we give the API a prompt and it discount 3 cents that was scary at first but we manage to limit the tokens to prevent this type of mistakes.
 
 ## What do you have planned for this week?
-- 
+- I have planned to finish the menu where your personal routes are going to look and start the edit and delete section.
 
 ---
