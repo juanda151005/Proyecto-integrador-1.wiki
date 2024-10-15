@@ -39,13 +39,11 @@ Table of Contents
 
 # 5. Project management
 - Weekly meetings
-   1. [Weekly 3: 2024-08-07](Weekly3.md)
-   2. [Weekly 4: 2024-08-14](Weekly4.md)
-   3. [Weekly 5: 2024-08-21](Weekly5.md)
-   4. [Weekly 6: 2024-08-28](Weekly6.md)
-   5. [Weekly 7: 2024-09-04](Weekly7.md)
-   6. [Weekly 8: 2024-09-11](Weekly8.md)
+   1. [Weekly 9: 2024-09-18](Weekly9.md)
+   2. [Weekly 10: 2024-09-25](Weekly10.md)
+   3. [Weekly 11: 2024-10-02](Weekly11.md)
+   4. [Weekly 12: 2024-10-16](Weekly12.md)
 - See sprint retrospective [here](Retrospective3.md)
 - See backlog [here](https://github.com/users/juanda151005/projects/3/views/4)
-- See presentation [here](#)
+- See presentation [here](#) PENDIENTE
 
