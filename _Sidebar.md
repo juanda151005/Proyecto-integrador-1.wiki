@@ -4,7 +4,7 @@ Welcome to the Proyecto-integrador-1 wiki!
  
 1. [Deliverable 1: Project definition and Software Requirements Specification](Deliverable_1.md)
 2. [Deliverable 2: Solution design and Functionality preview](Deliverable_2.md)
-3. [Deliverable 3: MVP](#)
+3. [Deliverable 3: MVP](Deliverable_3.md)
 4. [Deliverable 4: MVP + Documentation](#)
  
 # Reports
@@ -30,8 +30,8 @@ Welcome to the Proyecto-integrador-1 wiki!
 ## 2. Retrospective
  
    1. [Retrospective 1](Retrospective1.md)
-   2. [Retrospective 2](#)
-   3. [Retrospective 3](#)
+   2. [Retrospective 2](Retrospective2.md)
+   3. [Retrospective 3](Retrospective3.md)
    4. [Retrospective 4](#)
 
 ## 3. Activities
