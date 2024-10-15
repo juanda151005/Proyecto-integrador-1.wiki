@@ -5,7 +5,7 @@ Table of Contents
    - [1.2 Component Diagram](#12-component-diagram)
    - [1.3 Data Model](#13-data-model)
 
-- [2. Corporative Image](#2-corporative_image)
+- [2. Corporative Image](#2-corporative-image)
 
 - [3. Repository](#3-repository)
 
@@ -28,7 +28,7 @@ Table of Contents
 
 - See the model [here](https://app.genmymodel.com/api/projects/_tvoZ0G93Ee-m5L2WiEAA5A/diagrams/_tvoZ0m93Ee-m5L2WiEAA5A/svg)
 
-# 2. Corporative image
+# 2. Corporative Image
 - PENDIENTE
 
 # 3. Repository
