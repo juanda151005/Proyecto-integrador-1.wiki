@@ -13,11 +13,13 @@
 # Juan David Velasquez
 
 ## What work did you complete last week?
-- 
+- Last week I completed functional requirement 8, which dealt with the implementation of artificial intelligence.
+
 ## Are you facing any problem or issues?
-- 
+- I had a small problem with the realization of the prompt, so that the AI could yield good results.
+
 ## What have you planned for this week?
-- 
+- For this week I will look for information necessary for the realization of the requirements of delivery 4.
 ---
 
 # Samuel Villa Valencia
