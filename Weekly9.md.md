@@ -25,12 +25,13 @@
 # Samuel Villa Valencia
 
 ## What work did you finish last week?
-- 
+- I investigate about the IA implementation and look for different tool for travel rate.
+- I also add some final details related to the second sprint, more in terms of style and front develop.
 
 ## Do you have any problems or issues?
-- 
+- We had a discussion to decide what API we were going to use.
 
 ## What do you have planned for this week?
-- 
+- I have planned to start the development related to the openIA API that was the one we select.
 
 ---
