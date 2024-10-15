@@ -57,5 +57,5 @@ The nav-bar is present always in the site
    4. [Weekly 12: 2024-10-16](Weekly12.md)
 - See sprint retrospective [here](Retrospective3.md)
 - See backlog [here](https://github.com/users/juanda151005/projects/3/views/4)
-- See presentation [here](#) PENDIENTE
+- See presentation [here](https://www.canva.com/design/DAGTrxkAPIE/vLYU_2doK8Q71Ob2SM-y3Q/edit?utm_content=DAGTrxkAPIE&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
