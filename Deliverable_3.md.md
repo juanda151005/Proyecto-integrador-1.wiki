@@ -32,7 +32,7 @@ Table of Contents
 - PENDIENTE
 
 # 3. Repository
-- See the code and the .txt [here](https://github.com/juanda151005/Proyecto-integrador-1)
+- See the code [here](https://github.com/juanda151005/Proyecto-integrador-1)
 
 # 4. Video
 - [Click Here](#) PENDIENTE
