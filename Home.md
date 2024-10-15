@@ -30,8 +30,8 @@ Welcome to the Proyecto-integrador-1 wiki!
 ## 2. Retrospective
  
    1. [Retrospective 1](Retrospective1.md)
-   2. [Retrospective 2](#)
-   3. [Retrospective 3](#)
+   2. [Retrospective 2](Retrospective2.md)
+   3. [Retrospective 3](Retrospective3.md)
    4. [Retrospective 4](#)
 
 ## 3. Activities
