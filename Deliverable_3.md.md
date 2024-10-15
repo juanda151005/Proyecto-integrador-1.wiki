@@ -30,13 +30,16 @@ Table of Contents
 
 # 2. Corporative Image
 ## Discover the wonders the world has in store for you
-IMAGEN
+![image_with_white_bg](https://github.com/user-attachments/assets/8df5a336-7790-4e36-ae7c-289731354148)
 
-Homepage with the logo inthe nav bar and the lemma
+
+Homepage with the logo in the nav bar and the lemma
+
 ![image](https://github.com/user-attachments/assets/23948d1a-f6df-405b-9f83-f23ef12d81b5)
 -
 
 The nav-bar is present always in the site
+
 ![image](https://github.com/user-attachments/assets/1c1010ce-a84f-4c54-acba-7f57836f280e)
 -
 
