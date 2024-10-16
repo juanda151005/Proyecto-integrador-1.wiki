@@ -3,11 +3,11 @@
 # Bayron David Mena
 
 ## What work did you complete last week?
-- 
+- I started to look at which tool to use to implement the city of the day with ia
 ## Do you have any problems?
-- 
+- We discussed the technology we will use in the implementation of the ia
 ## What do you have planned for this week?
-- 
+- I will start developing the functionality
 ---
 
 # Juan David Velasquez
