@@ -3,11 +3,11 @@
 # Bayron David Mena
 
 ## What work did you complete last week?
-- 
+- Last week I developed functional requirement 14 (City of the day)
 ## Do you have any problems?
-- 
+- I didn't have problem last week.
 ## What do you have planned for this week?
-- 
+- Add some styles to the city of the day page
 ---
 
 # Juan David Velasquez
