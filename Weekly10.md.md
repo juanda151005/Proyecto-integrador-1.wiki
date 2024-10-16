@@ -3,11 +3,11 @@
 # Bayron David Mena
 
 ## What work did you complete last week?
-- 
+- I started to develop the functionality of the city of the day.
 ## Do you have any problems?
-- 
+- One problem I had was that the dependency updated to that of my colleagues and did not work for me.
 ## What do you have planned for this week?
-- 
+- Finish completing the requirement and update the dependencies correctly. 
 ---
 
 # Juan David Velasquez
