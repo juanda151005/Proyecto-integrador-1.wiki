@@ -13,10 +13,10 @@
 # Juan David Velasquez
 
 ## What work did you complete last week?
-- 
+- Last week I developed the necessary templates for the implementation of functional requirement 3.
 
 ## Are you facing any problem or issues?
-- 
+- I didn't have problems last week.
 
 ## What have you planned for this week?
 - For this week I hope to develop the logic of the last functional requirement in my charge, which tries to respond to the reviews of the cities.
