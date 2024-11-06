@@ -19,7 +19,7 @@
 - 
 
 ## What have you planned for this week?
-- For this week I hope to develop the last functional requirement in my charge which tries to respond to the reviews of the cities.
+- For this week I hope to develop the logic of the last functional requirement in my charge, which tries to respond to the reviews of the cities.
 ---
 
 # Samuel Villa Valencia
