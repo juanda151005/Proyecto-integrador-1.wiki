@@ -65,7 +65,15 @@ Table of Contents
 - PENDIENTE
 
 # 5. Future work
-- PENDIENTE
+For the next steps of TravelRate we had some ideas of improvements we can have:
+
+| UID  | Requirement Description                                                                                                                                           |
+|------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| FRidea1 | When the information of a city is updated in the database the notification system could notify users interested in that city to keep the users informed of changes or news. |
+| FRidea2 | If the user wants to see specific rankings the web app should offer more detailed rankings, such as the top 50 by continent using the same ranking system. |
+| FRidea3 | If the user wants to see more cities, the app should have more cities in their data base. |
+| FRidea4 | If the user wants to modify an IA generated route, the modifications must be done and generate the route again. |
+| FRidea5 | If the user wants to make a route based on the city of the day the app should provide the tools to make it. |
 
 # 6. Repository
 - See the code [here](https://github.com/juanda151005/Proyecto-integrador-1)
@@ -75,7 +83,6 @@ PENDIENTE
 - [Click Here](#)
 
 # 8. Project management
-PENDIENTE
 - Weekly meetings
    1. [Weekly 13: 2024-10-23](Weekly13.md)
    2. [Weekly 14: 2024-10-30](Weekly14.md)
