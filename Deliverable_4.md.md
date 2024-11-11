@@ -44,8 +44,8 @@ Table of Contents
 | FR17 | If the user enter in the website, the web application should provide a style for every page.                                        | YES |
 
 # 2. Infographic
-
-- PENDIENTE
+![Travelrate](https://github.com/user-attachments/assets/d1eb3f10-771e-4d79-bed4-832dc67b9222)
+- Watch it [here](https://www.canva.com/design/DAGWMdsD1NY/9E48D7WHbgmZZ3sp3M9qTw/edit?utm_content=DAGWMdsD1NY&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 # 3. System design
 ## 3.1 Deployment view
