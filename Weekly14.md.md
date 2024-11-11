@@ -25,12 +25,14 @@
 # Samuel Villa Valencia
 
 ## What work did you finish last week?
-- 
+- I complete the home page, the nav bar and login and sign up styles, I also solve the problem I had last week.
+- I start to make the rest of the designs and create all CSS files to linked with the HTML´s files.
+- I also re-make the page of city of the day with the styles.
 
 ## Do you have any problems or issues?
-- 
+- I didn´t have problems this week.
 
 ## What do you have planned for this week?
-- 
+- I hope to finish the rest of the CSS styles to make the HTML pages more clean and aesthetically pleasing.
 
 ---
