@@ -26,7 +26,6 @@ Welcome to the Proyecto-integrador-1 wiki!
    13. [Weekly 13: 2024-10-23](Weekly13.md)
    14. [Weekly 14: 2024-10-30](Weekly14.md)
    15. [Weekly 15: 2024-11-06](Weekly15.md)
-   16. [Weekly 16: 2024-11-13](Weekly16.md)
 
 ## 2. Retrospective
  
