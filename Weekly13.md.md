@@ -25,12 +25,13 @@
 # Samuel Villa Valencia
 
 ## What work did you finish last week?
-- 
+- I start the styles of the whole page, I made some little changes in the nav bar and I concrete a specific color palette for the whole site.
+- I also start making the login and sign up design.
 
 ## Do you have any problems or issues?
-- 
+- I had a problem to incorporate the form template into the CSS styles and I am still figuring out how to solve it.
 
 ## What do you have planned for this week?
-- 
+- Finish the forms template adaptation and finish the home page, and the login and sign up styles.
 
 ---
