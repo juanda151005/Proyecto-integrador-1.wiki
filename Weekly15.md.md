@@ -25,12 +25,13 @@
 # Samuel Villa Valencia
 
 ## What work did you finish last week?
-- 
+- I finish almost the whole styles of the page, I only got left the route section.
+- I also start to make the wiki of the 4th deliverable.
 
 ## Do you have any problems or issues?
-- 
+- I didn´t have problems but I underestimate the time to make all CSS and HTML corrections and additions.
 
 ## What do you have planned for this week?
-- 
+- I planned to finish the route section styles and finish the deliverable 4.
 
 ---
