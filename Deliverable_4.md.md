@@ -80,7 +80,6 @@ PENDIENTE
    1. [Weekly 13: 2024-10-23](Weekly13.md)
    2. [Weekly 14: 2024-10-30](Weekly14.md)
    3. [Weekly 15: 2024-11-06](Weekly15.md)
-   4. [Weekly 16: 2024-11-13](Weekly16.md)
 - See sprint retrospective [here](Retrospective4.md)
 - See backlog [here](https://github.com/users/juanda151005/projects/3/views/4)
 - See presentation [here](#) 
