@@ -51,7 +51,7 @@ Table of Contents
 - See the model [here](https://app.diagrams.net/#G1aVcM926P5WvedM0dhtuKxjFp5jGvAZfx#%7B%22pageId%22%3A%22GkCrJs4gbzh0Ej0KVgI3%22%7D)
 
 ## 3.2 Implementation view
-![image](https://github.com/user-attachments/assets/818e3675-cb01-48c2-84cf-40e2c7423ec7)
+![image](https://github.com/user-attachments/assets/182d0e57-f785-4252-a6dd-eeb64950e0a2)
 - See the model [here](https://drive.google.com/file/d/1aVcM926P5WvedM0dhtuKxjFp5jGvAZfx/view?usp=sharing)
 
 ## 3.3 Data model
