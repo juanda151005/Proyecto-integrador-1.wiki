@@ -19,8 +19,6 @@ Table of Contents
 
 - [8. Project management](#8-project-management)
 
-- [9. Sprint review](#9-Sprint-review)
-
 
 # 1 Project requirements
 | UID  | Requirement Description | Developed (Yes / No)                                                                                                                                             |
@@ -89,7 +87,4 @@ PENDIENTE
    3. [Weekly 15: 2024-11-06](Weekly15.md)
 - See sprint retrospective [here](Retrospective4.md)
 - See backlog [here](https://github.com/users/juanda151005/projects/3/views/4)
-- See presentation [here](#) 
-
-# 9. Sprint review
-- Pendiente hasta la devolución
+- See presentation [here](https://www.canva.com/design/DAGTrxkAPIE/vLYU_2doK8Q71Ob2SM-y3Q/edit?utm_content=DAGTrxkAPIE&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton) 
