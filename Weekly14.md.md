@@ -3,11 +3,11 @@
 # Bayron David Mena
 
 ## What work did you complete last week?
-- 
+- complete the development of requirement 9
 ## Do you have any problems?
-- 
+- i didn't have problems last week 
 ## What do you have planned for this week?
-- 
+- i hope this week make the deployment
 ---
 
 # Juan David Velasquez
