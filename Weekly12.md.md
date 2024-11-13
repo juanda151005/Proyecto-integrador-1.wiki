@@ -3,11 +3,11 @@
 # Bayron David Mena
 
 ## What work did you complete last week?
-- 
+- I started looking for possible solutions for FR09.
 ## Do you have any problems?
-- 
+- I didn't have any problems
 ## What do you have planned for this week?
-- 
+- start developing the requirement
 ---
 
 # Juan David Velasquez
