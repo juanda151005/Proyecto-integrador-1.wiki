@@ -3,11 +3,11 @@
 # Bayron David Mena
 
 ## What work did you complete last week?
-- 
+- Add some styles and improve the performance of the search criteria
 ## Do you have any problems?
-- 
+- I didn't have any problems
 ## What do you have planned for this week?
-- 
+- make the deployment for the final delivery
 ---
 
 # Juan David Velasquez
