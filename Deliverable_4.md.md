@@ -60,7 +60,12 @@ Table of Contents
 - See the model [here](https://app.genmymodel.com/api/projects/_tvoZ0G93Ee-m5L2WiEAA5A/diagrams/_tvoZ0m93Ee-m5L2WiEAA5A/svg)
 
 # 4. Usability Analysis
-- PENDIENTE
+| Comment / Observation  | Possible improvement action | Developed (Yes / No)                                                                                                                                             |
+|------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|----|
+|It could be useful that when you modify a route with IA help it update the description with the new citifies | If the user wants to see the route with a modification the web app could provide the route with the information updated with the new cities and also provide a IA recommendation with that new info.| YES |
+|It could be useful that when the page is loading you could see it more easily. | If the user enter in a section like IA recommendations the web app should show an emergent page that shows it´s loading. | NO |
+|A very helpful platform, which makes it easier to get to know different tourist sites. | If the user enter in the routes a map could be shown with the cities.| NO |
+|Good and interesting recommendations based on culture and history and user-friendly interface. | The site should allow in the criteria part that the user enter their own criteria.| NO |
 
 # 5. Future work
 For the next steps of TravelRate we had some ideas of improvements we can have:
