@@ -77,8 +77,7 @@ For the next steps of TravelRate we had some ideas of improvements we can have:
 - See the code [here](https://github.com/juanda151005/Proyecto-integrador-1)
 
 # 7. Video
-PENDIENTE
-- [Click Here](#)
+- [Click Here](https://www.youtube.com/watch?v=t6PqaHVDz4E)
 
 # 8. Project management
 - Weekly meetings
