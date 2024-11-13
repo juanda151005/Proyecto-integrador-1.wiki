@@ -3,11 +3,11 @@
 # Bayron David Mena
 
 ## What work did you complete last week?
-- 
+- I started to develop the requirement
 ## Do you have any problems?
-- 
+- I had a problem incorporating the logic of the filters and search criteria and I am still figuring out how to solve it.
 ## What do you have planned for this week?
-- 
+- finish the requirement 9
 ---
 
 # Juan David Velasquez
